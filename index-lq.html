@@ -77,14 +77,7 @@
 
     .app-selaras-bg {
       background-color: #4b6cb7;
-      background-image:
-        linear-gradient(var(--bg-tint-overlay), var(--bg-tint-overlay)),
-        var(--bg-image-url),
-        radial-gradient(circle at 75% 24%, rgba(251, 191, 36, 0.22), transparent 36%),
-        var(--bg-gradient-fallback);
-      background-size: cover, cover, auto, cover;
-      background-position: center, center, center, center;
-      background-repeat: no-repeat;
+      
     }
 
     .glass-card {
@@ -221,10 +214,13 @@
   </style>
 </head>
 <body class="bg-stone-900 text-stone-800 font-sans antialiased flex justify-center min-h-screen select-none">
-
+<div class="fixed inset-0 z-0 pointer-events-none">
+  <img src="inisih comel.jpg" alt="Background" class="w-full h-full object-cover object-center">
+  <div class="absolute inset-0 bg-[#222e4e]/30"></div>
+</div>
   <!-- Mobile Container Mockup (Layar Smartphone) -->
-  <div class="w-full max-w-md app-selaras-bg text-white min-h-screen flex flex-col relative shadow-2xl overflow-x-hidden border border-white/25">
-
+  <div class="w-full max-w-md text-white min-h-screen flex flex-col relative z-10 shadow-2xl overflow-x-hidden">
+    
     <!-- ================= TOP FLOATING BAR ================= -->
     <header class="sticky top-0 z-40 bg-[#2c3f6e]/85 border-b border-white/20 px-4 py-2.5 flex items-center justify-between text-white">
       <div class="flex items-center space-x-2">
@@ -1396,7 +1392,7 @@
         </div>
 
         <!-- Kotak Detail -->
-        <div id="detail_musawah_1" class="hidden mt-2.5 p-2.5 rounded-xl bg-black/30 border border-white/20 text-[10px] text-justify leading-relaxed text-white/95">
+        <div id="detail_musawah_1" class="hidden mt-2.5 p-2.5 rounded-xl bg-black/30 border border-white/20 text-xs text-justify leading-relaxed text-white/95">
           <div class="konten-penjelasan hidden">
             <span class="font-bold text-amber-200 block mb-1 text-left">💡 Penjelasan Balaghah:</span>
             <p>
@@ -1447,7 +1443,7 @@
             <button type="button" data-bm-key="bm_51" onclick="event.stopPropagation(); onClickMaterialBookmark('bm_51', this)" class="mat-bm-btn relative z-20 px-2.5 py-1 rounded-lg bg-amber-300/20 hover:bg-amber-300/35 border border-amber-300/60 text-xs font-extrabold text-amber-200 flex items-center justify-center transition cursor-pointer select-none" title="Bookmark">🔖</button>
           </div>
 
-          <div id="detail_ijaz_q1" class="hidden mt-2.5 p-2.5 rounded-xl bg-black/30 border border-white/20 text-[10px] text-justify leading-relaxed text-white/95">
+          <div id="detail_ijaz_q1" class="hidden mt-2.5 p-2.5 rounded-xl bg-black/30 border border-white/20 text-xs text-justify leading-relaxed text-white/95">
             <div class="konten-penjelasan hidden">
               <span class="font-bold text-amber-200 block mb-1 text-left">💡 Penjelasan Balaghah:</span>
               <p>
@@ -1478,7 +1474,7 @@
             <button type="button" data-bm-key="bm_52" onclick="event.stopPropagation(); onClickMaterialBookmark('bm_52', this)" class="mat-bm-btn relative z-20 px-2.5 py-1 rounded-lg bg-amber-300/20 hover:bg-amber-300/35 border border-amber-300/60 text-xs font-extrabold text-amber-200 flex items-center justify-center transition cursor-pointer select-none" title="Bookmark">🔖</button>
           </div>
 
-          <div id="detail_ijaz_q2" class="hidden mt-2.5 p-2.5 rounded-xl bg-black/30 border border-white/20 text-[10px] text-justify leading-relaxed text-white/95">
+          <div id="detail_ijaz_q2" class="hidden mt-2.5 p-2.5 rounded-xl bg-black/30 border border-white/20 text-xs text-justify leading-relaxed text-white/95">
             <div class="konten-penjelasan hidden">
               <span class="font-bold text-amber-200 block mb-1 text-left">💡 Penjelasan Balaghah:</span>
               <p>
@@ -1515,7 +1511,7 @@
             <button type="button" data-bm-key="bm_53" onclick="event.stopPropagation(); onClickMaterialBookmark('bm_53', this)" class="mat-bm-btn relative z-20 px-2.5 py-1 rounded-lg bg-amber-300/20 hover:bg-amber-300/35 border border-amber-300/60 text-xs font-extrabold text-amber-200 flex items-center justify-center transition cursor-pointer select-none" title="Bookmark">🔖</button>
           </div>
 
-          <div id="detail_ijaz_q3" class="hidden mt-2.5 p-2.5 rounded-xl bg-black/30 border border-white/20 text-[10px] text-justify leading-relaxed text-white/95">
+          <div id="detail_ijaz_q3" class="hidden mt-2.5 p-2.5 rounded-xl bg-black/30 border border-white/20 text-xs text-justify leading-relaxed text-white/95">
             <div class="konten-penjelasan hidden">
               <span class="font-bold text-amber-200 block mb-1 text-left">💡 Penjelasan Balaghah:</span>
               <p>
@@ -1556,7 +1552,7 @@
             <button type="button" data-bm-key="bm_54" onclick="event.stopPropagation(); onClickMaterialBookmark('bm_54', this)" class="mat-bm-btn relative z-20 px-2.5 py-1 rounded-lg bg-amber-300/20 hover:bg-amber-300/35 border border-amber-300/60 text-xs font-extrabold text-amber-200 flex items-center justify-center transition cursor-pointer select-none" title="Bookmark">🔖</button>
           </div>
 
-          <div id="detail_ijaz_h1" class="hidden mt-2.5 p-2.5 rounded-xl bg-black/30 border border-white/20 text-[10px] text-justify leading-relaxed text-white/95">
+          <div id="detail_ijaz_h1" class="hidden mt-2.5 p-2.5 rounded-xl bg-black/30 border border-white/20 text-xs text-justify leading-relaxed text-white/95">
             <div class="konten-penjelasan hidden">
               <span class="font-bold text-amber-200 block mb-1 text-left">💡 Penjelasan Balaghah:</span>
               <p>
@@ -1586,7 +1582,7 @@
             <button type="button" data-bm-key="bm_55" onclick="event.stopPropagation(); onClickMaterialBookmark('bm_55', this)" class="mat-bm-btn relative z-20 px-2.5 py-1 rounded-lg bg-amber-300/20 hover:bg-amber-300/35 border border-amber-300/60 text-xs font-extrabold text-amber-200 flex items-center justify-center transition cursor-pointer select-none" title="Bookmark">🔖</button>
           </div>
 
-          <div id="detail_ijaz_h2" class="hidden mt-2.5 p-2.5 rounded-xl bg-black/30 border border-white/20 text-[10px] text-justify leading-relaxed text-white/95">
+          <div id="detail_ijaz_h2" class="hidden mt-2.5 p-2.5 rounded-xl bg-black/30 border border-white/20 text-xs text-justify leading-relaxed text-white/95">
             <div class="konten-penjelasan hidden">
               <span class="font-bold text-amber-200 block mb-1 text-left">💡 Penjelasan Balaghah:</span>
               <p>
@@ -1615,7 +1611,7 @@
             <button type="button" data-bm-key="bm_56" onclick="event.stopPropagation(); onClickMaterialBookmark('bm_56', this)" class="mat-bm-btn relative z-20 px-2.5 py-1 rounded-lg bg-amber-300/20 hover:bg-amber-300/35 border border-amber-300/60 text-xs font-extrabold text-amber-200 flex items-center justify-center transition cursor-pointer select-none" title="Bookmark">🔖</button>
           </div>
 
-          <div id="detail_ijaz_h3" class="hidden mt-2.5 p-2.5 rounded-xl bg-black/30 border border-white/20 text-[10px] text-justify leading-relaxed text-white/95">
+          <div id="detail_ijaz_h3" class="hidden mt-2.5 p-2.5 rounded-xl bg-black/30 border border-white/20 text-xs text-justify leading-relaxed text-white/95">
             <div class="konten-penjelasan hidden">
               <span class="font-bold text-amber-200 block mb-1 text-left">💡 Penjelasan Balaghah:</span>
               <p>
@@ -1661,7 +1657,7 @@
           <button type="button" data-bm-key="bm_57" onclick="event.stopPropagation(); onClickMaterialBookmark('bm_57', this)" class="mat-bm-btn relative z-20 px-2.5 py-1 rounded-lg bg-amber-300/20 hover:bg-amber-300/35 border border-amber-300/60 text-xs font-extrabold text-amber-200 flex items-center justify-center transition cursor-pointer select-none" title="Bookmark">🔖</button>
         </div>
 
-        <div id="detail_ithnab_1" class="hidden mt-2.5 p-2.5 rounded-xl bg-black/30 border border-white/20 text-[10px] text-justify leading-relaxed text-white/95">
+        <div id="detail_ithnab_1" class="hidden mt-2.5 p-2.5 rounded-xl bg-black/30 border border-white/20 text-xs text-justify leading-relaxed text-white/95">
           <div class="konten-penjelasan hidden">
             <span class="font-bold text-amber-200 block mb-1 text-left">💡 Penjelasan Balaghah:</span>
             <p>
@@ -1692,7 +1688,7 @@
           <button type="button" data-bm-key="bm_58" onclick="event.stopPropagation(); onClickMaterialBookmark('bm_58', this)" class="mat-bm-btn relative z-20 px-2.5 py-1 rounded-lg bg-amber-300/20 hover:bg-amber-300/35 border border-amber-300/60 text-xs font-extrabold text-amber-200 flex items-center justify-center transition cursor-pointer select-none" title="Bookmark">🔖</button>
         </div>
 
-        <div id="detail_ithnab_2" class="hidden mt-2.5 p-2.5 rounded-xl bg-black/30 border border-white/20 text-[10px] text-justify leading-relaxed text-white/95">
+        <div id="detail_ithnab_2" class="hidden mt-2.5 p-2.5 rounded-xl bg-black/30 border border-white/20 text-xs text-justify leading-relaxed text-white/95">
           <div class="konten-penjelasan hidden">
             <span class="font-bold text-amber-200 block mb-1 text-left">💡 Penjelasan Balaghah:</span>
             <p>
@@ -1723,7 +1719,7 @@
           <button type="button" data-bm-key="bm_59" onclick="event.stopPropagation(); onClickMaterialBookmark('bm_59', this)" class="mat-bm-btn relative z-20 px-2.5 py-1 rounded-lg bg-amber-300/20 hover:bg-amber-300/35 border border-amber-300/60 text-xs font-extrabold text-amber-200 flex items-center justify-center transition cursor-pointer select-none" title="Bookmark">🔖</button>
         </div>
 
-        <div id="detail_ithnab_3" class="hidden mt-2.5 p-2.5 rounded-xl bg-black/30 border border-white/20 text-[10px] text-justify leading-relaxed text-white/95">
+        <div id="detail_ithnab_3" class="hidden mt-2.5 p-2.5 rounded-xl bg-black/30 border border-white/20 text-xs text-justify leading-relaxed text-white/95">
           <div class="konten-penjelasan hidden">
             <span class="font-bold text-amber-200 block mb-1 text-left">💡 Penjelasan Balaghah:</span>
             <p>
@@ -1755,7 +1751,7 @@
           <button type="button" data-bm-key="bm_60" onclick="event.stopPropagation(); onClickMaterialBookmark('bm_60', this)" class="mat-bm-btn relative z-20 px-2.5 py-1 rounded-lg bg-amber-300/20 hover:bg-amber-300/35 border border-amber-300/60 text-xs font-extrabold text-amber-200 flex items-center justify-center transition cursor-pointer select-none" title="Bookmark">🔖</button>
         </div>
 
-        <div id="detail_ithnab_4" class="hidden mt-2.5 p-2.5 rounded-xl bg-black/30 border border-white/20 text-[10px] text-justify leading-relaxed text-white/95">
+        <div id="detail_ithnab_4" class="hidden mt-2.5 p-2.5 rounded-xl bg-black/30 border border-white/20 text-xs text-justify leading-relaxed text-white/95">
           <div class="konten-penjelasan hidden">
             <span class="font-bold text-amber-200 block mb-1 text-left">💡 Penjelasan Balaghah:</span>
             <p>
@@ -1785,7 +1781,7 @@
           <button type="button" data-bm-key="bm_61" onclick="event.stopPropagation(); onClickMaterialBookmark('bm_61', this)" class="mat-bm-btn relative z-20 px-2.5 py-1 rounded-lg bg-amber-300/20 hover:bg-amber-300/35 border border-amber-300/60 text-xs font-extrabold text-amber-200 flex items-center justify-center transition cursor-pointer select-none" title="Bookmark">🔖</button>
         </div>
 
-        <div id="detail_ithnab_5" class="hidden mt-2.5 p-2.5 rounded-xl bg-black/30 border border-white/20 text-[10px] text-justify leading-relaxed text-white/95">
+        <div id="detail_ithnab_5" class="hidden mt-2.5 p-2.5 rounded-xl bg-black/30 border border-white/20 text-xs text-justify leading-relaxed text-white/95">
           <div class="konten-penjelasan hidden">
             <span class="font-bold text-amber-200 block mb-1 text-left">💡 Penjelasan Balaghah:</span>
             <p>
@@ -1816,7 +1812,7 @@
           <button type="button" data-bm-key="bm_62" onclick="event.stopPropagation(); onClickMaterialBookmark('bm_62', this)" class="mat-bm-btn relative z-20 px-2.5 py-1 rounded-lg bg-amber-300/20 hover:bg-amber-300/35 border border-amber-300/60 text-xs font-extrabold text-amber-200 flex items-center justify-center transition cursor-pointer select-none" title="Bookmark">🔖</button>
         </div>
 
-        <div id="detail_ithnab_6" class="hidden mt-2.5 p-2.5 rounded-xl bg-black/30 border border-white/20 text-[10px] text-justify leading-relaxed text-white/95">
+        <div id="detail_ithnab_6" class="hidden mt-2.5 p-2.5 rounded-xl bg-black/30 border border-white/20 text-xs text-justify leading-relaxed text-white/95">
           <div class="konten-penjelasan hidden">
             <span class="font-bold text-amber-200 block mb-1 text-left">💡 Penjelasan Balaghah:</span>
             <p>
@@ -1847,7 +1843,7 @@
           <button type="button" data-bm-key="bm_63" onclick="event.stopPropagation(); onClickMaterialBookmark('bm_63', this)" class="mat-bm-btn relative z-20 px-2.5 py-1 rounded-lg bg-amber-300/20 hover:bg-amber-300/35 border border-amber-300/60 text-xs font-extrabold text-amber-200 flex items-center justify-center transition cursor-pointer select-none" title="Bookmark">🔖</button>
         </div>
 
-        <div id="detail_ithnab_7" class="hidden mt-2.5 p-2.5 rounded-xl bg-black/30 border border-white/20 text-[10px] text-justify leading-relaxed text-white/95">
+        <div id="detail_ithnab_7" class="hidden mt-2.5 p-2.5 rounded-xl bg-black/30 border border-white/20 text-xs text-justify leading-relaxed text-white/95">
           <div class="konten-penjelasan hidden">
             <span class="font-bold text-amber-200 block mb-1 text-left">💡 Penjelasan Balaghah:</span>
             <p>
